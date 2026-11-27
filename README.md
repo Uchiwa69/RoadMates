@@ -68,7 +68,6 @@ Les fichiers `*.js` de `features/` contiennent la logique métier pure (matching
 | --- | --- |
 | [`docs/produit/`](docs/produit/) | Vision produit et personas, cahier des charges (Markdown et PDF), story map et critères d'acceptation |
 | [`docs/prototype/`](docs/prototype/) | Plan du prototype : répartition du travail, parcours de démo |
-| [`pitch/`](pitch/) | Présentation investisseurs (sources des diapos, préparation à l'oral) |
 
 ## Limites connues
 
