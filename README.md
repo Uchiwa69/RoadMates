@@ -36,7 +36,7 @@ La pastille **« Mode démo »** (en bas à droite sur ordinateur, en haut sur m
 | Inès, Karim, Sofia, Tom, Maya | Les autres rôles du parcours (accepter une demande, payer sa part…) |
 | Partenaires (fictifs) | L'espace partenaire : publier, suspendre une offre de groupe ; un partenaire non validé ne peut pas publier |
 
-Parcours de démo détaillé : [`docs/prototype/PLAN-PROTOTYPE.md`](docs/prototype/PLAN-PROTOTYPE.md), § 6.
+Parcours de démo détaillé : [`docs/prototype/PLAN-PROTOTYPE.md`](docs/prototype/PLAN-PROTOTYPE.md), § 5.
 
 ## Organisation du code
 

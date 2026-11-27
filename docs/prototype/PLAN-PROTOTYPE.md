@@ -46,7 +46,7 @@ Les montants sont en **centimes** (240 € = 24000) pour éviter les erreurs d'a
 
 | Temps | Cérémonie | Ce qu'on fait |
 | --- | --- | --- |
-| 0 → 2 min | **Sprint planning** | `git pull`, `git switch -c feat/decouverte` (A) ou `feat/groupe` (B), relire son backlog ci-dessous, coller le prompt de démarrage dans Claude |
+| 0 → 2 min | **Sprint planning** | `git pull`, `git switch -c feat/decouverte` (A) ou `feat/groupe` (B), relire son backlog ci-dessous |
 | 2 → 20 min | **Développement** | Une story à la fois, dans l'ordre du backlog. Après chaque story : vérifier ses critères d'acceptation, puis `git commit` |
 | 20 → 23 min | **Revue** | `npm run build` sans erreur, jouer son parcours dans le navigateur, noter ce qui n'est pas fini |
 | 23 → 25 min | **Intégration** | `git fetch` puis `git rebase origin/main`, puis `git push origin HEAD:main`. Comme on ne touche pas aux mêmes fichiers, il n'y a pas de conflit |
@@ -79,33 +79,7 @@ Chaque carte de voyageur pointe vers `paths.profil(user.id)` : c'est la page de 
 | 5 | **US-14** Payer sa part (simulé) | `/groupes/:groupId` | « Payer ma part » passe la part à `payee` ; impossible de payer deux fois ; le créateur voit qui a payé |
 | bonus | **US-15** Statut de la dépense | `/groupes/:groupId` | « En attente » tant qu'une part est impayée, « Complète » quand tout est payé |
 
-## 4. Prompts de démarrage à coller dans Claude
-
-**Partie A**
-
-```
-Lis PLAN-PROTOTYPE.md et story-map-roadmates.md. Je suis la partie A (Découverte).
-Tu travailles uniquement dans app/src/features/decouverte/. Ne modifie jamais
-app/src/shared/, App.jsx, main.jsx, index.css ni app/src/features/groupe/.
-Tu n'écris que dans les collections users et trips via updateDb.
-Implémente mon backlog dans l'ordre (US-02+US-03, US-05, US-04, US-01, Accueil),
-en respectant les critères d'acceptation de la story map. Après chaque story :
-npm run build, puis propose-moi le commit. Les liens vers un profil utilisent paths.profil(id).
-```
-
-**Partie B**
-
-```
-Lis PLAN-PROTOTYPE.md et story-map-roadmates.md. Je suis la partie B (Groupe et frais).
-Tu travailles uniquement dans app/src/features/groupe/. Ne modifie jamais
-app/src/shared/, App.jsx, main.jsx, index.css ni app/src/features/decouverte/.
-Tu n'écris que dans les collections requests, groups, messages et expenses via updateDb.
-Implémente mon backlog dans l'ordre (US-08, US-09, US-10, US-13, US-14),
-en respectant les critères d'acceptation de la story map. Paiement simulé, montants en centimes.
-Après chaque story : npm run build, puis propose-moi le commit.
-```
-
-## 5. Lancer l'application
+## 4. Lancer l'application
 
 ```
 cd app
@@ -115,7 +89,7 @@ npm run dev
 
 Puis ouvrir l'adresse affichée (http://localhost:5173). Le bouton « Réinitialiser la démo » remet les données de départ.
 
-## 6. Démo devant le jury (parcours du CDC §11)
+## 5. Démo devant le jury (parcours du CDC §11)
 
 Dans les données de démo, Léa est déjà en contact avec Inès et Sofia. Le jury la voit donc ajouter un 4e voyageur, Karim.
 
