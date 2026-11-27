@@ -1,18 +1,20 @@
 {
   "v": 4,
-  "createdOnFiles": { "v": 1, "at": "2026-10-30T10:30:00Z" },
+  "createdOnFiles": { "v": 1, "at": "2026-10-30T14:30:00Z" },
   "lists": "css",
   "title": "Pitch RoadMates",
   "cover": "cover",
-  "order": ["cover", "vision", "discovery", "stories", "storymap", "priorisation", "contraintes", "technique", "lea", "karim", "monique", "fin"],
+  "order": ["cover", "vision", "discovery", "personas", "story", "storymap", "priorisation", "contraintes", "technique", "demo", "investir", "fin"],
   "sections": {
-    "s1": { "description": "Personne 1 : vision, Discovery, user stories et personas.", "start": "cover" },
-    "s2": { "description": "Personne 2 : story map, priorisation, contraintes et technique.", "start": "storymap" },
-    "s3": { "description": "La démo, persona par persona.", "start": "lea" }
+    "s1": { "description": "Le pourquoi : la vision de RoadMates", "start": "cover" },
+    "s2": { "description": "Ce que la Discovery nous a appris, et pour qui on code", "start": "discovery" },
+    "s3": { "description": "Ce qu’on construit et dans quel ordre", "start": "story" },
+    "s4": { "description": "Contraintes et choix techniques", "start": "contraintes" },
+    "s5": { "description": "La preuve : la démo, puis la demande", "start": "demo" }
   },
   "faces": {
-    "fraunces": { "family": "Fraunces", "href": "https://fonts.googleapis.com/css2?family=Fraunces:wght@400..700&family=Plus+Jakarta+Sans:wght@400..700&display=swap" },
-    "plus-jakarta-sans": { "family": "Plus Jakarta Sans", "href": "https://fonts.googleapis.com/css2?family=Fraunces:wght@400..700&family=Plus+Jakarta+Sans:wght@400..700&display=swap" }
+    "fraunces": { "family": "Fraunces", "href": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" },
+    "plus-jakarta-sans": { "family": "Plus Jakarta Sans", "href": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" }
   },
   "designSystems": []
 }

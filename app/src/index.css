@@ -119,4 +119,3 @@ label { font-weight: 500; }
 }
 .erreur { color: var(--erreur); font-weight: 500; }
 .vide { color: var(--texte-2); }
-.a-faire { padding: var(--e-3); border: 2px dashed var(--bord-fort); border-radius: var(--r-m); color: var(--texte-2); }

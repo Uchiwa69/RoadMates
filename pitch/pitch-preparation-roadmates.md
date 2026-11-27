@@ -9,19 +9,19 @@ Pendant la démo, Personne 2 manipule l'app et Personne 1 raconte du point de vu
 |---|---|---|---|
 | 1 | Titre | Personne 1 | 0:30 |
 | 2 | Vision | Personne 1 | 1:00 |
-| 3 | Résultats Discovery | Personne 1 | 1:00 |
-| 4 | User stories et personas | Personne 1 | 1:00 |
-| 5 | Story map | Personne 2 | 1:30 |
-| 6 | Kano et MoSCoW | Personne 2 | 1:00 |
-| 7 | Contraintes | Personne 2 | 1:00 |
-| 8 | Solutions techniques | Personne 2 | 1:00 |
-| 9 | Démo : Léa | Personne 2 à l'app, Personne 1 raconte | 5:00 |
-| 10 | Démo : Karim | Personne 2 à l'app, Personne 1 raconte | 3:00 |
-| 11 | Démo : Monique | Personne 2 à l'app, Personne 1 raconte | 3:00 |
+| 3 | Résultats Discovery | Personne 1 | 1:30 |
+| 4 | Personas | Personne 1 | 1:00 |
+| 5 | User stories | Personne 1 | 1:00 |
+| 6 | Story map | Personne 2 | 1:30 |
+| 7 | Kano et MoSCoW | Personne 2 | 1:00 |
+| 8 | Contraintes | Personne 2 | 1:00 |
+| 9 | Solutions techniques | Personne 2 | 1:00 |
+| 10 | Démo : Léa, Karim, Monique, puis les partenaires | Personne 2 à l'app, Personne 1 raconte | 10:00 |
+| 11 | Investir | Les deux | 1:30 |
 | 12 | Conclusion | Les deux | 0:30 |
-| | **Total** | | **≈ 19:30** |
+| | **Total** | | **≈ 21:30** |
 
-Une diapo courte par point de la consigne, puis la démo par persona. Le scénario de chaque démo est dans les notes de la diapo du persona.
+Une diapo courte par point de la consigne, puis la démo en trois actes. Le scénario complet de la démo est dans les notes de la diapo 10.
 
 ## Avant de présenter
 
@@ -53,7 +53,7 @@ Dans le prototype, les messages sont chiffrés mais la clé reste dans le naviga
 Ce sont des sondages commerciaux (Skyscanner, Ifop, Amadeus) : des tendances. Notre prochaine étape est de faire 10 entretiens avec des voyageurs solo, et notre guide d'entretien est prêt.
 
 **Combien coûte le MVP et en combien de temps ?**
-Le Must représente environ 43 jours de travail sur 78 au total. Le budget reste à chiffrer : [à compléter].
+Environ 46 k€ pour construire le MVP : 102,4 jours (89 jours de lots et 15 % de réserve) à un TJM de 450 €, notre hypothèse. Le détail par livrable est sur la diapo 11. L'exploitation mensuelle (hébergement, vérifications d'identité, modération) n'est pas encore chiffrée.
 
 **Pourquoi des agents IA pour construire le prototype ?**
 Pour aller vite : plusieurs agents ont travaillé en parallèle, chacun sur sa partie, avec une coordination écrite et une vérification avant chaque fusion. Le prototype sert à démontrer, pas à être mis en production.
